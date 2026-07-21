@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinar: Dominando o Desenvolvimento Web</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Webinar Dev Web</h1>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero com CTA -->
+        <section class="hero">
+            <div class="container">
+                <h2>Aprenda a criar sites incríveis do zero</h2>
+                <p>Participe do nosso webinar gratuito e dê o primeiro passo na sua carreira de tecnologia.</p>
+                <button id="ctaButton">Inscreva-se Agora</button>
+            </div>
+        </section>
+
+        <!-- Seção Sobre e Formulário de Contato -->
+        <section class="sobre-contato" id="inscricao">
+            <div class="container">
+                <div class="sobre">
+                    <h2>Sobre o Evento</h2>
+                    <p>Neste evento online e ao vivo, você aprenderá as bases do HTML, CSS e JavaScript de forma prática. Ideal para iniciantes!</p>
+                </div>
+
+                <div class="formulario">
+                    <h2>Garanta sua vaga</h2>
+                    <form id="contactForm">
+                        <input type="text" id="nome" placeholder="Seu Nome Completo" required>
+                        <input type="email" id="email" placeholder="Seu E-mail" required>
+
+                        <!-- Campos para a API do ViaCEP -->
+                        <div class="cep-group">
+                            <input type="text" id="cep" placeholder="Seu CEP (Apenas números)" maxlength="8" required>
+                            <span id="cep-status"></span>
+                        </div>
+                        
+                        <div class="endereco-group">
+                            <input type="text" id="rua" placeholder="Rua" disabled>
+                            <input type="text" id="bairro" placeholder="Bairro" disabled>
+                            <input type="text" id="cidade" placeholder="Cidade" disabled>
+                            <input type="text" id="estado" placeholder="Estado" disabled>
+                        </div>
+
+                        <textarea id="mensagem" placeholder="Por que você quer participar?" rows="4" required></textarea>
+                        
+                        <button type="submit" class="submit-btn">Concluir Inscrição</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
